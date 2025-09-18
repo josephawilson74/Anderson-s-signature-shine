@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Anderson Signature Shine</title>
+  <style>
+    /* --- Global Styles --- */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #0d0d0d;
+      color: #f2f2f2;
+      line-height: 1.6;
+    }
+    header {
+      background: #1a1a1a;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #e6b800;
+    }
+    header img {
+      max-width: 180px;
+      display: block;
+      margin: 0 auto 10px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: #e6b800;
+    }
+    header p {
+      font-size: 1.1rem;
+      color: #ccc;
+    }
+    nav {
+      background: #0d0d0d;
+      text-align: center;
+      padding: 10px 0;
+      border-bottom: 1px solid #333;
+    }
+    nav a {
+      color: #f2f2f2;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #e6b800;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #e6b800;
+      font-size: 2rem;
+    }
+    .packages, .addons {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 8px;
+      border: 1px solid #333;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.02);
+      border-color: #e6b800;
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #e6b800;
+    }
+    .price {
+      font-size: 1.5rem;
+      margin: 10px 0;
+      color: #fff;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      margin: 8px 0;
+    }
+    .toggle-grid {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 8px 0;
+    }
+    .toggle-grid input[type="checkbox"] {
+      transform: scale(1.3);
+    }
+    form {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 8px;
+      border: 1px solid #333;
+    }
+    form label {
+      display: block;
+      margin: 10px 0 5px;
+    }
+    form input, form select, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      background: #0d0d0d;
+      border: 1px solid #333;
+      color: #f2f2f2;
+      border-radius: 4px;
+    }
+    form button {
+      background: #e6b800;
+      color: #0d0d0d;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    form button:disabled {
+      background: #555;
+      cursor: not-allowed;
+    }
+    footer {
+      background: #1a1a1a;
+      text-align: center;
+      padding: 20px;
+      border-top: 2px solid #e6b800;
+    }
+    footer a {
+      color: #e6b800;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img src="logo.png" alt="Anderson Signature Shine Logo">
+    <h1>Anderson Signature Shine</h1>
+    <p>"Luxury Detailing. Precision. Shine."</p>
+  </header>
+
+  <!-- Nav -->
+  <nav>
+    <a href="#packages">Packages</a>
+    <a href="#addons">Add-Ons</a>
+    <a href="#booking">Booking</a>
+    <a href="#policies">Policies</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Packages -->
+  <section id="packages">
+    <h2>Detailing Packages</h2>
+    <div class="packages">
+      <div class="card">
+        <h3>Silver Package</h3>
+        <p class="price">$120</p>
+        <ul>
+          <li>Exterior wash</li>
+          <li>Vacuum interior</li>
+          <li>Wipe down surfaces</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Gold Package</h3>
+        <p class="price">$200</p>
+        <ul>
+          <li>Everything in Silver</li>
+          <li>Clay bar treatment</li>
+          <li>Carpet shampoo</li>
+          <li>Wax application</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Platinum Package</h3>
+        <p class="price">$350</p>
+        <ul>
+          <li>Everything in Gold</li>
+          <li>Two-step paint correction</li>
+          <li>Premium ceramic coating</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Add-Ons -->
+  <section id="addons">
+    <h2>Build Your Own / Add-On Services</h2>
+    <div class="addons">
+      <div class="card">
+        <h3>Interior</h3>
+        <div class="toggle-grid">
+          <span>Vacuum Only ($40)</span>
+          <input type="checkbox" data-price="40">
+        </div>
+        <div class="toggle-grid">
+          <span>Shampoo Seats ($60)</span>
+          <input type="checkbox" data-price="60">
+        </div>
+        <div class="toggle-grid">
+          <span>Leather Conditioning ($50)</span>
+          <input type="checkbox" data-price="50">
+        </div>
+      </div>
+      <div class="card">
+        <h3>Exterior</h3>
+        <div class="toggle-grid">
+          <span>Basic Wash ($30)</span>
+          <input type="checkbox" data-price="30">
+        </div>
+        <div class="toggle-grid">
+          <span>Clay Bar ($70)</span>
+          <input type="checkbox" data-price="70">
+        </div>
+        <div class="toggle-grid">
+          <span>Wax ($80)</span>
+          <input type="checkbox" data-price="80">
+        </div>
+      </div>
+    </div>
+    <p><strong>Total Add-Ons Selected: $<span id="addons-total">0</span></strong></p>
+  </section>
+
+  <!-- Booking -->
+  <section id="booking">
+    <h2>Book Your Appointment</h2>
+    <form id="booking-form" action="https://formspree.io/f/xzzvndkr" method="POST">
+      <label for="name">Full Name</label>
+      <input type="text" name="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" name="email" required>
+
+      <label for="phone">Phone</label>
+      <input type="tel" name="phone" required>
+
+      <label for="package">Select Package</label>
+      <select name="package" required>
+        <option value="Silver Package - $120">Silver Package - $120</option>
+        <option value="Gold Package - $200">Gold Package - $200</option>
+        <option value="Platinum Package - $350">Platinum Package - $350</option>
+      </select>
+
+      <label for="message">Additional Notes</label>
+      <textarea name="message" rows="4"></textarea>
+
+      <!-- PayPal Button -->
+      <div id="paypal-container"></div>
+
+      <button id="submit-btn" type="submit" disabled>Submit Booking</button>
+    </form>
+  </section>
+
+  <!-- Policies -->
+  <section id="policies">
+    <h2>Policies</h2>
+    <ul>
+      <li>$25 non-refundable deposit required (applied to total).</li>
+      <li>$10 travel fee for locations 25+ miles away.</li>
+      <li>Remaining balance due upon completion (cash or card).</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Phone: <a href="tel:+13366874654">(336) 687-4654</a></p>
+    <p>Email: <a href="mailto:CarolinaPrecisionDetail@gmail.com">CarolinaPrecisionDetail@gmail.com</a></p>
+    <p>Follow us: 
+      <a href="#">Facebook</a> | 
+      <a href="#">TikTok</a>
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Anderson Signature Shine. All Rights Reserved.</p>
+  </footer>
+
+  <!-- PayPal Script -->
+  <script src="https://www.paypal.com/sdk/js?client-id=AZE0TzqsTnDK8LMUPRNSqQmwZmcq0bYGWUjooEUvZxJ8gFlM2zi7x6RqA0KbhJz0sDFgYLvLu9imjt0I&currency=USD"></script>
+  <script>
+    // Add-ons calculator
+    const addonChecks = document.querySelectorAll('[data-price]');
+    const addonsTotal = document.getElementById('addons-total');
+    addonChecks.forEach(c => c.addEventListener('change', () => {
+      let total = 0;
+      addonChecks.forEach(c2 => { if (c2.checked) total += parseFloat(c2.dataset.price); });
+      addonsTotal.textContent = total;
+    }));
+
+    // PayPal Deposit Integration
+    paypal.Buttons({
+      createOrder: function(data, actions) {
+        return actions.order.create({
+          purchase_units: [{
+            amount: { value: '25.00' } // deposit
+          }]
+        });
+      },
+      onApprove: function(data, actions) {
+        return actions.order.capture().then(function(details) {
+          alert('Deposit received! Thank you, ' + details.payer.name.given_name);
+          document.getElementById('submit-btn').disabled = false;
+        });
+      }
+    }).render('#paypal-container');
+  </script>
+</body>
+</html>
